@@ -17,11 +17,16 @@ body {
     color: var(--text);
     font: 1.125rem/1.65 Newsreader, Georgia, serif;
     min-height: 100vh;
+    cursor: url("./assets/custom-cursor.png") 16 16, auto;
 
     /* Keep your original background */
     background:
         linear-gradient(#12100fc4, #12100fc4),
         url("background-tile.webp") top center / 100% auto repeat-y;
+}
+
+a, button {
+    cursor: url("./assets/custom-cursor.png") 16 16, pointer;
 }
 
 .main-title {
@@ -738,9 +743,8 @@ img {
     letter-spacing: 2px;
     font-size: 12px;
     font-weight: 500;
-    border: 1px solid #9c8458;
-    background-image: url("./assets/ButtonBG.avif");
-    background-size: cover;
+    background-image: url("./assets/buttontop.avif");
+    background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
     transition: all 0.3s ease;
@@ -749,38 +753,8 @@ img {
 .social-links a:hover {
     background-image: none;
     border-color: #e2cc99;
-    box-shadow: 0 0 18px rgba(197, 170, 115, 0.25);
-    background-image: url("./assets/ButtonBG.avif");
+    background-image: url("./assets/buttontop.avif");
     transform: translateY(-3px);
-}
-
-.social-links a::before,
-.social-links a::after {
-    content: "";
-    position: absolute;
-    width: 6px;
-    height: 6px;
-    border-color: #c5aa73;
-    border-style: solid;
-    transition: all 0.3s ease;
-}
-
-.social-links a::before {
-    top: -3px;
-    left: -3px;
-    border-width: 1px 0 0 1px;
-}
-
-.social-links a::after {
-    bottom: -3px;
-    right: -3px;
-    border-width: 0 1px 1px 0;
-}
-
-.social-links a:hover::before,
-.social-links a:hover::after {
-    width: 12px;
-    height: 12px;
 }
 
 .indiskill {
